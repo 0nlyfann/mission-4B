@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover, user-scalable=yes">
+  <title>To Do List • Agenda Harian</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app-container">
+  <div class="header">
+    <h1> To Do List</h1>
+  </div>
+
+  <!-- form tambah tugas baru -->
+  <div class="form-card">
+    <div class="form-group">
+      <label> Agenda</label>
+      <textarea id="taskInput" placeholder="Tulis agenda di sini..."></textarea>
+    </div>
+    <div class="form-group">
+      <label> Level prioritas</label>
+      <select id="prioritySelect" class="priority-select">
+        <option value="low"> Low</option>
+        <option value="medium"> Medium (penting)</option>
+        <option value="high"> High (urgent)</option>
+      </select>
+    </div>
+    <button class="btn-submit" id="addTaskBtn">+ Tambahkan agenda</button>
+  </div>
+
+  <!-- filter dan hapus seluruh -->
+  <div class="filter-bar">
+    <button id="deleteAllBtn" class="delete-all">Hapus semua list</button>
+  </div>
+
+
+
+  
+  <!-- dua kolom: To Do (belum selesai) dan Done -->
+  <div class="columns">
+    <!-- kolom kiri: tugas yang harus dikerjakan -->
+    <div class="col">
+      <h2>To Do <span style="font-size: 0.8rem;" id="pendingCount">(0)</span></h2>
+      <ul id="pendingList" class="task-list">
+        <li class="empty-message">Belum ada agenda. Yuk buat tugas baru!</li>
+      </ul>
+    </div>
+
+    <!-- kolom kanan: tugas selesai (DONE) -->
+    <div class="col">
+      <h2>Done <span style="font-size: 0.8rem;" id="doneCount">(0)</span></h2>
+      <ul id="doneList" class="task-list">
+        <li class="empty-message">Tugas yang selesai akan muncul di sini</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
